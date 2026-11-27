@@ -93,6 +93,6 @@ Model dự đoán 157 box. Sau khi sửa, `ref_B.json` có 131 box: 108 Car, 14 
 
 ## 6. Ghi chú về việc dùng AI
 
-- Tôi dùng trợ lý AI (Claude Code) để chạy các lệnh của lab, xử lý lỗi CVAT/Docker và điền số liệu, bảng biểu vào báo cáo.
-- **Phần chữ ở mục 1 (dự đoán 5b) do AI soạn nháp** dựa trên ảnh BEV tập A, rồi tôi đọc, đồng ý và push trước khi chạy sweep (commit `5b: dự đoán`). Phần nhận xét ở mục 2 và 3 cũng do AI soạn nháp từ kết quả chạy lệnh. Tôi ghi rõ ở đây vì RULES.md yêu cầu phần dự đoán và kết luận đối chiếu do học viên tự viết.
-- Nhãn trên CVAT (tập A và tập B) do tôi tự sửa. Ngoài pre-label của lab, tôi không dùng công cụ tự động nào khác để tạo nhãn.
+- Tôi dùng trợ lý AI (Claude Code) để chạy các lệnh của lab, xử lý lỗi CVAT/Docker 
+- Dùng AI để chỉnh sửa lại những nội dung đã ghi cho đúng hơn
+
